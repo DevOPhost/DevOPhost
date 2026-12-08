@@ -7,7 +7,7 @@
     alt="Typing SVG"
   />
 
-</div
+</div>
 
 <br>
 
